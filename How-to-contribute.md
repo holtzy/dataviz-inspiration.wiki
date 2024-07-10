@@ -2,16 +2,21 @@
 
 If you read this, it is probably because you want to help me grow [Dataviz-inspiration.com](https://www.dataviz-inspiration.com).
 
-Thank you _so much_ for this!
+Thank you _so much_!
+
+🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏
 
 
 # A tour of the project
 
 Dataviz inspiration is a list of all the dataviz projects I love. 
+
 A bit like a Pinterest wall of graphs.
 
 Two images are available for each chart:
+
 - the "zoom" image is the one you see on the main wall. It must be _vertical_ and at least 300px wide. The screenshot can target only a selection of the whole graph. Find a portion of the graph that will look good on the wall.
+
 - the "full" image is the whole graph. It is displayed when someone clicks on a picture of the wall to enlarge it.
 
 
@@ -25,7 +30,9 @@ __Figure 2: a "full" image is used for the detailed project pages__
 
 # viz-list.ts
 
-The file `viz-list.ts` is the only one you will have to edit. It is a big javascript object that lists all the "projects".
+The file `viz-list.ts` is the __only file__ you will have to edit. 
+It is a big javascript object that lists all the "projects".
+
 Each item in the array looks like this:
 
 ```
@@ -49,3 +56,21 @@ Each item in the array looks like this:
 ```
 
 Explanation of each property:
+
+- `id`: a number that increments with each new project
+- `title`: will appear at the top of each graph tile
+- `date`: publication date
+- `author`: who made the project
+- `url`: project link
+- `img`: an array of image objects. Indeed, one project can have several images! Each item contains:
+  - `full`: the filename of the full-size image
+  - `zoom`: the filename of the zoomed-in image
+  - `chartId`: an array of chart IDs associated with the image. Check the top of the file to see the options.
+- `contextDescription`: a brief overview explaining the relevance and purpose of the project. Does not talk about dataviz, but about the topic.
+- `chartDescription`: a detailed description of graph. Why is it worth displaying it in this website? Highlight its features such as interactivity, design, and types of visualizations
+- `tools`: an array of tools used to create the dashboard, each containing:
+  - `name`: the name of the tool
+  - `link`: a URL to the code or tutorial
+- `luminosity`: an array indicating the supported display modes, such as "light" and "dark"
+- `interactive`: a boolean indicating whether the dashboard is interactive
+
