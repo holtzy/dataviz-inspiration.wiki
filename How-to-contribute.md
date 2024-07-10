@@ -27,8 +27,15 @@ __Figure 2: a "full" image is used for the detailed project pages__
 <img width="1459" alt="image" src="https://github.com/holtzy/dataviz-inspiration/assets/10254401/864a4172-53ea-4965-9e95-542a32c902b1">
 
 
+# What project should I add?
 
-# viz-list.ts
+You can suggest any project you like!
+I will review it and merge if I like it too.
+
+You can also browse any item in the `issue` tab of the GitHub repo. I have a evergreen growing list of projects to add.
+
+
+# How can I add a project to the list?
 
 The file `viz-list.ts` is the __only file__ you will have to edit. 
 It is a big javascript object that lists all the "projects".
@@ -74,3 +81,4 @@ Explanation of each property:
 - `luminosity`: an array indicating the supported display modes, such as "light" and "dark"
 - `interactive`: a boolean indicating whether the dashboard is interactive
 
+So all you have to do is to add 1 item in this array. You also need to provide the 2 images in the `public/image/` folder.
