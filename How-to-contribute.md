@@ -10,6 +10,18 @@ Thank you _so much_ for this!
 Dataviz inspiration is a list of all the dataviz projects I love. 
 A bit like a Pinterest wall of graphs.
 
+Two images are available for each chart:
+- the "zoom" image is the one you see on the main wall. It must be _vertical_ and at least 300px wide. The screenshot can target only a selection of the whole graph. Find a portion of the graph that will look good on the wall.
+- the "full" image is the whole graph. It is displayed when someone clicks on a picture of the wall to enlarge it.
+
+
+__Figure 1: a set of "zoom" images displayed on the wall__
+<img width="1305" alt="image" src="https://github.com/holtzy/dataviz-inspiration/assets/10254401/9c32b5ac-fd71-4714-9991-e56151ccf06c">
+
+__Figure 2: a "full" image is used for the detailed project pages__
+<img width="1459" alt="image" src="https://github.com/holtzy/dataviz-inspiration/assets/10254401/864a4172-53ea-4965-9e95-542a32c902b1">
+
+
 
 # viz-list.ts
 
